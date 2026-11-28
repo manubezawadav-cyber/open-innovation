@@ -1,11 +1,11 @@
 # Hackathon Submission
 
 - **Project:** CareerCompass
-- **Hackathon:** [add name]
-- **Track:** [add track]
+- **Track:** Open Innovation
 - **Author:** Kallakuri Charan Sai Lokesh
 - **Live demo:** https://finicky-pathfinder-career-flow.base44.app/
-- **Demo video:** [add link]
+- **GitHub Pages:** https://manubezawadav-cyber.github.io/open-innovation/
+- **LinkedIn post:** https://lnkd.in/p/dPnS2tMw
 
 ## Tagline
 Take a 3-minute quiz and get a path to your career.
@@ -19,11 +19,5 @@ An interest quiz suggests careers with match scores, salary ranges and skills. E
 ## How it was built
 Built on Base44. The quiz uses the RIASEC interest framework.
 
-## Challenges
-[Describe one or two real problems you faced.]
-
-## What we learned
-[Add your own takeaways.]
-
 ## What's next
-See `docs/ROADMAP.md`.
+Social features, skill-building tracks and more Indian languages.
